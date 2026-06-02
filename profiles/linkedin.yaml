@@ -1,0 +1,23 @@
+# LinkedIn Profile Scraper
+name: linkedin
+domain: linkedin.com
+difficulty: hard
+anti_bot: cloudflare
+browser_preference: chromium
+humanize: true
+block_images: true
+block_webrtc: true
+selectors:
+  name: "h1.text-heading-xlarge"
+  headline: "div.text-body-medium"
+  about: "div.display-flex.ph5.pv3 span"
+  experience: "section[id='experience'] li"
+  education: "section[id='education'] li"
+wait_for: "h1"
+wait_timeout: 30000
+extra_headers:
+  Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+request_delay: [3.0, 8.0]
+pages_per_session: 3
+description: "LinkedIn profiles - Cloudflare protected, requires careful approach"
+tags: ["social", "professional", "cloudflare"]

@@ -1,0 +1,20 @@
+# Glassdoor
+name: glassdoor
+domain: glassdoor.com
+difficulty: medium
+anti_bot: cloudflare
+browser_preference: chromium
+humanize: true
+block_images: true
+block_webrtc: true
+selectors:
+  company_name: "h1"
+  rating: "span.css-1xxx"
+  reviews: "a[href*='reviews']"
+  salaries: "a[href*='salary']"
+wait_for: "h1"
+wait_timeout: 15000
+request_delay: [2.0, 5.0]
+pages_per_session: 5
+description: "Glassdoor - Cloudflare protected"
+tags: ["jobs", "reviews", "cloudflare"]

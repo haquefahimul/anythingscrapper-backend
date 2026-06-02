@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: anythingscraper-engine
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: DB_PATH
+        value: /app/data/orchestra.db
+    healthCheckPath: /api/health

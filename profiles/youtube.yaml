@@ -1,0 +1,21 @@
+# YouTube
+name: youtube
+domain: youtube.com
+difficulty: hard
+anti_bot: generic
+browser_preference: chromium
+humanize: false
+block_images: false
+block_webrtc: true
+selectors:
+  title: "h1.ytd-watch-metadata yt-formatted-string"
+  description: "#description-inner"
+  channel: "ytd-channel-name a"
+  views: "span.view-count"
+  date: "#info span"
+wait_for: "h1"
+wait_timeout: 15000
+request_delay: [2.0, 5.0]
+pages_per_session: 5
+description: "YouTube video pages - Google anti-bot"
+tags: ["video", "google", "media"]

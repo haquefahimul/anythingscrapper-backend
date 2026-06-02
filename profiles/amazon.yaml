@@ -1,0 +1,22 @@
+# Amazon
+name: amazon
+domain: amazon.com
+difficulty: medium
+anti_bot: generic
+browser_preference: chromium
+humanize: false
+block_images: false
+block_webrtc: true
+selectors:
+  title: "span#productTitle"
+  price: "span.a-price span.a-offscreen"
+  rating: "span.a-icon-alt"
+  reviews: "span#acrCustomerReviewText"
+  description: "div#productDescription"
+  features: "div#feature-bullets li"
+wait_for: "span#productTitle"
+wait_timeout: 15000
+request_delay: [2.0, 5.0]
+pages_per_session: 5
+description: "Amazon product pages - moderate protection"
+tags: ["ecommerce", "shopping", "medium"]

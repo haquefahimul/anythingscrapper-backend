@@ -1,0 +1,18 @@
+# Facebook
+name: facebook
+domain: facebook.com
+difficulty: extreme
+anti_bot: generic
+browser_preference: chromium
+humanize: true
+block_images: true
+block_webrtc: true
+selectors:
+  name: "h1"
+  about: "div[data-pagelet='ProfileAppSection_0']"
+wait_for: "body"
+wait_timeout: 20000
+request_delay: [5.0, 15.0]
+pages_per_session: 2
+description: "Facebook - extremely aggressive anti-bot, use with caution"
+tags: ["social", "extreme", "meta"]

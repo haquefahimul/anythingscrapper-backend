@@ -1,0 +1,21 @@
+# Reddit
+name: reddit
+domain: reddit.com
+difficulty: medium
+anti_bot: cloudflare
+browser_preference: chromium
+humanize: false
+block_images: true
+block_webrtc: true
+selectors:
+  title: "h1"
+  post_body: "div[data-testid='post-container']"
+  comments: "div.Comment"
+  upvotes: "button[aria-label='upvote']"
+  author: "a[data-testid='post_author_link']"
+wait_for: "h1"
+wait_timeout: 15000
+request_delay: [2.0, 5.0]
+pages_per_session: 5
+description: "Reddit - Cloudflare managed challenge"
+tags: ["social", "forum", "cloudflare"]

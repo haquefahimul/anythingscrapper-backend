@@ -1,0 +1,20 @@
+# Twitter/X
+name: twitter
+domain: twitter.com
+difficulty: hard
+anti_bot: generic
+browser_preference: chromium
+humanize: true
+block_images: false
+block_webrtc: true
+selectors:
+  tweet: "article[data-testid='tweet']"
+  text: "div[data-testid='tweetText']"
+  username: "div[data-testid='User-Name']"
+  likes: "span[data-testid='like']"
+wait_for: "article"
+wait_timeout: 15000
+request_delay: [2.0, 6.0]
+pages_per_session: 3
+description: "Twitter/X - aggressive rate limiting"
+tags: ["social", "microblog", "hard"]

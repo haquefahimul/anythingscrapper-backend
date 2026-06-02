@@ -1,0 +1,21 @@
+# Indeed Job Listings
+name: indeed
+domain: indeed.com
+difficulty: medium
+anti_bot: none
+browser_preference: chromium
+humanize: false
+block_images: false
+block_webrtc: false
+selectors:
+  job_title: "h2.jobTitle a span"
+  company: "span.companyName"
+  location: "div.companyLocation"
+  salary: "span.salary-snippet"
+  description: "div.job-snippet"
+wait_for: "div.jobsearch-ResultsList"
+wait_timeout: 10000
+request_delay: [1.0, 3.0]
+pages_per_session: 10
+description: "Indeed job listings - moderate protection"
+tags: ["jobs", "listing", "medium"]
